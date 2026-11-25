@@ -1,10 +1,10 @@
 # Privacy Policy
 
-**Effective date: 2026-05-29**
+**Effective date: SET ON THE DAY THIS IS PUBLISHED**
 
 This Privacy Policy explains how Pulse ("Pulse", "the app") handles your data.
 
-The short version: **Pulse does not collect any data about you.** It is a local-first iOS app — your financial information stays on your device, with optional sync through your own iCloud account.
+The short version: **your financial data stays on your device and in your own iCloud.** With your agreement, Pulse measures which features are used and which errors happen, under a random ID that isn't tied to you. It never sends amounts, balances, names or notes.
 
 ---
 
@@ -12,9 +12,9 @@ The short version: **Pulse does not collect any data about you.** It is a local-
 
 Pulse is an independent iOS app. Contact: spruce.buffalo.6n@icloud.com.
 
-## 2. What data Pulse handles
+## 2. Your financial data
 
-You enter financial information into Pulse — accounts, transactions, budget categories, portfolio holdings, property values, scheduled entries, and similar. **This data is stored on your device, in Apple's SwiftData persistence layer.** Pulse does not transmit any of this data to the developer or to any third-party server.
+You enter financial information into Pulse: accounts, transactions, budget categories, portfolio holdings, property values, scheduled entries, and similar. **This data is stored on your device, in Apple's SwiftData persistence layer.** It is not part of the usage measurement described in section 5.
 
 ## 3. iCloud sync
 
@@ -25,41 +25,91 @@ If you have iCloud enabled on your device, Pulse uses Apple's CloudKit private d
 - This sync is between you and Apple. See [Apple's Privacy Policy](https://www.apple.com/legal/privacy/) for how Apple handles iCloud data.
 - You can disable iCloud sync at any time in iOS Settings → [your name at the top] → iCloud → Pulse.
 
-## 4. Third-party services
+## 4. Market prices
 
 Pulse fetches live market data from **Yahoo Finance** to display current prices for the shares, ETFs, and cryptocurrencies in your portfolio, and current foreign-exchange rates for multi-currency display.
 
 - These requests contain only the ticker symbol or currency pair being looked up (for example, "AAPL", "BTC-USD", "EUR/USD").
-- **No personally identifying information is sent.** Your identity, account balances, transactions, and holdings list are never transmitted.
-- These are standard anonymous URL requests — equivalent to a weather app querying a forecast service.
+- Your identity, account balances, transactions, and holdings list are never transmitted.
 
-Pulse does not embed any analytics SDKs, advertising networks, crash reporters, or other third-party tracking services.
+Pulse contains no advertising network and no third-party SDK for measuring use or reporting crashes. The measurement in section 5 is Pulse's own, and nothing in it is used to follow you across other companies' apps or websites.
 
-## 5. Local authentication
+## 5. Usage measurement
+
+Pulse asks once whether you want to share usage data. **Nothing is sent unless you agree.** You can change your answer at any time in Settings → Privacy & security → Share usage data.
+
+### What is sent
+
+When you agree, Pulse creates a random ID on your device. The ID is not derived from your name, your Apple account, your device or anything else about you, and Pulse holds nothing that links it to you. A reinstalled app gets a new ID.
+
+On each day you use the app, Pulse sends one summary for that day, and may replace it with an updated one later the same day. A summary holds exactly this:
+
+- the random ID;
+- the calendar day the summary is for, and the calendar day you agreed to measurement;
+- the app version and build number;
+- the major iOS version (for example 18), the app's language (one of the ten Pulse ships in, or "other"), and whether the device is an iPhone or an iPad;
+- roughly how many entries the app holds, as one of five ranges (none, under 100, under 1,000, under 10,000, or more);
+- which main screens you opened and which actions you took that day (for example "added an expense", "ran an import", "created a backup"), each with a count that stops at "more than 20";
+- which errors the app handled: the operation (for example bank sync, import, price refresh), the general kind (for example offline, timeout), whether a server answered with a 4xx or 5xx status, and a count;
+- which first-run steps you have completed;
+- which optional features are switched on (iCloud sync, app lock, hide numbers, hide cents, a widget, the watch app, a connected bank, notifications);
+- which sections hold data (a budget period, holdings, scheduled entries, grants, properties).
+
+The complete list is shown in the app, in Settings → Privacy & security → What Pulse sends.
+
+### What is never sent
+
+Amounts, balances, account or category names, notes, ticker symbols you hold, the text of an error, the time of day, or your location.
+
+### Where it goes and how long it is kept
+
+- Summaries are sent to a server run for Pulse on **Cloudflare** and stored in a database held **in the EU**.
+- **A summary is deleted within 90 days.**
+- Each night the server adds the summaries up into totals, such as how many installs were active or how many used a feature. The totals hold no ID and are kept longer.
+- As a summary arrives, the server also records one count for each feature, each operation that had an error, and each first-run step in it. These count records hold no ID. Cloudflare keeps them for about three months. They are stored by Cloudflare outside the EU database described above.
+- **No IP address is kept.** Like any internet service, Cloudflare sees the address a request comes from in order to carry it. Pulse's server does not read that address, does not store it, and has request logging switched off.
+
+Usage data is not sold, not shared with advertisers, and not combined with anything else that could identify you.
+
+### Switching off and erasing
+
+- **Switch off:** Settings → Privacy & security → Share usage data. Pulse stops sending. What was sent before stays until you erase it or until it is deleted on the schedule above.
+- **Erase:** Settings → Privacy & security → What Pulse sends → Erase my usage data. This deletes every summary stored under your ID from the live database at once, and from the database's restore history within 30 days.
+- **What erasing cannot remove:** the totals and the count records described above. They hold no ID, so there is nothing to find yours by. The count records are gone after about three months.
+- Deleting the app, or using "Delete all data" inside it, does not erase usage data. Erase it first if you want it gone sooner than the schedule above.
+
+### Asking by email
+
+Because nothing links the ID to you, we cannot look up your usage data from an email address, and **we will never ask you to send us your ID.** To erase your usage data, use the Erase button in the app. If you no longer have the app, your summaries are deleted within 90 days on their own.
+
+## 6. Local authentication
 
 If you enable Face ID, Touch ID, or device passcode lock in Pulse's settings, authentication is performed by Apple's `LocalAuthentication` framework on your device. **Biometric data never leaves your device** and is never accessible to Pulse or the developer.
 
-## 6. Push notifications
+## 7. Push notifications
 
 Pulse uses Apple's Push Notification service to deliver reminders about upcoming vesting events for grants you have tracked. These notifications are scheduled on your device or via Apple's push service; the developer has no access to their content.
 
-## 7. Data export and deletion
+## 8. Data export and deletion
 
 - **CSV export:** You can export your data to CSV files using Settings → Data → Export. These files are saved by you, locally; the developer never sees them.
-- **Deletion:** To remove all your Pulse data, uninstall the app from your device. If you have used iCloud sync, also delete the app's data from iCloud: iOS Settings → [your name at the top] → iCloud → Manage Account Storage → Pulse → Delete.
+- **Deleting your financial data:** uninstall the app from your device. If you have used iCloud sync, also delete the app's data from iCloud: iOS Settings → [your name at the top] → iCloud → Manage Account Storage → Pulse → Delete.
+- **Deleting usage data:** see "Switching off and erasing" in section 5.
 
-## 8. Children's privacy
+## 9. Children's privacy
 
-Pulse is rated 4+ in the App Store, meaning it is suitable for users of all ages. The app does not collect any data from any user, including children. Pulse does not participate in Apple's "Made for Kids" program and is not specifically directed at children under 13.
+Pulse is rated 4+ in the App Store. It does not participate in Apple's "Made for Kids" program and is not directed at children under 13. Pulse does not ask for anyone's age. Usage is measured only where the person using the app agrees, as described in section 5.
 
-## 9. International users
+## 10. International users
 
-Pulse has no servers and does not transfer your data anywhere — it stays on your device and (optionally) in your own iCloud account. If you use iCloud, your data is handled by Apple under Apple's privacy practices and the data-residency rules of your iCloud account.
+Your financial data stays on your device and, if you use it, in your own iCloud account, where Apple handles it under its own privacy practices and the data-residency rules of your iCloud account.
 
-## 10. Changes to this policy
+Usage summaries are stored in the EU. The count records described in section 5 are stored by Cloudflare and are not tied to the EU.
+
+## 11. Changes to this policy
 
 If this policy is updated, the "Effective date" above will change.
 
-## 11. Contact
+## 12. Contact
 
 Questions about this policy or about Pulse's privacy practices: **spruce.buffalo.6n@icloud.com**.
