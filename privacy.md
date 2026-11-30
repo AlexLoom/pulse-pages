@@ -4,7 +4,7 @@
 
 This Privacy Policy explains how Pulse ("Pulse", "the app") handles your data.
 
-The short version: **your financial data stays on your device and in your own iCloud.** With your agreement, Pulse measures which features are used and which errors happen, under a random ID that isn't tied to you. It never sends amounts, balances, names or notes.
+The short version: **your financial data stays on your device and in your own iCloud.** Pulse also measures which features are used and which errors happen, under a random ID that isn't tied to you, and you can switch this off in Settings. It never sends amounts, balances, names or notes.
 
 ---
 
@@ -36,16 +36,16 @@ Pulse contains no advertising network and no third-party SDK for measuring use o
 
 ## 5. Usage measurement
 
-Pulse asks once whether you want to share usage data. **Nothing is sent unless you agree.** You can change your answer at any time in Settings → Privacy & security → Share usage data.
+Usage measurement is **on by default**. You can switch it off at any time in Settings → Privacy & security → Share usage data; Pulse then stops counting and sending.
 
 ### What is sent
 
-When you agree, Pulse creates a random ID on your device. The ID is not derived from your name, your Apple account, your device or anything else about you, and Pulse holds nothing that links it to you. A reinstalled app gets a new ID.
+The first time Pulse runs with measurement on, it creates a random ID on your device. The ID is not derived from your name, your Apple account, your device or anything else about you, and Pulse holds nothing that links it to you. A reinstalled app gets a new ID.
 
 On each day you use the app, Pulse sends one summary for that day, and may replace it with an updated one later the same day. A summary holds exactly this:
 
 - the random ID;
-- the calendar day the summary is for, and the calendar day you agreed to measurement;
+- the calendar day the summary is for, and the calendar day the ID was made;
 - the app version and build number;
 - the major iOS version (for example 18), the app's language (one of the ten Pulse ships in, or "other"), and whether the device is an iPhone or an iPad;
 - roughly how many entries the app holds, as one of five ranges (none, under 100, under 1,000, under 10,000, or more);
@@ -54,8 +54,6 @@ On each day you use the app, Pulse sends one summary for that day, and may repla
 - which first-run steps you have completed;
 - which optional features are switched on (iCloud sync, app lock, hide numbers, hide cents, a widget, the watch app, a connected bank, notifications);
 - which sections hold data (a budget period, holdings, scheduled entries, grants, properties).
-
-The complete list is shown in the app, in Settings → Privacy & security → What Pulse sends.
 
 ### What is never sent
 
@@ -74,7 +72,7 @@ Usage data is not sold, not shared with advertisers, and not combined with anyth
 ### Switching off and erasing
 
 - **Switch off:** Settings → Privacy & security → Share usage data. Pulse stops sending. What was sent before stays until you erase it or until it is deleted on the schedule above.
-- **Erase:** Settings → Privacy & security → What Pulse sends → Erase my usage data. This deletes every summary stored under your ID from the live database at once, and from the database's restore history within 30 days.
+- **Erase:** Settings → Privacy & security → Erase my usage data. This deletes every summary stored under your ID from the live database at once, and from the database's restore history within 30 days. If measurement is still on, Pulse then starts again under a new ID.
 - **What erasing cannot remove:** the totals and the count records described above. They hold no ID, so there is nothing to find yours by. The count records are gone after about three months.
 - Deleting the app, or using "Delete all data" inside it, does not erase usage data. Erase it first if you want it gone sooner than the schedule above.
 
@@ -98,7 +96,7 @@ Pulse uses Apple's Push Notification service to deliver reminders about upcoming
 
 ## 9. Children's privacy
 
-Pulse is rated 4+ in the App Store. It does not participate in Apple's "Made for Kids" program and is not directed at children under 13. Pulse does not ask for anyone's age. Usage is measured only where the person using the app agrees, as described in section 5.
+Pulse is rated 4+ in the App Store. It does not participate in Apple's "Made for Kids" program and is not directed at children under 13. Pulse does not ask for anyone's age. Usage measurement is described in section 5 and can be switched off in Settings.
 
 ## 10. International users
 
