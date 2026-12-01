@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Effective date: SET ON THE DAY THIS IS PUBLISHED**
+**Effective date: 1 December 2026**
 
 This Privacy Policy explains how Pulse ("Pulse", "the app") handles your data.
 
