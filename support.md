@@ -34,7 +34,7 @@ Pulse supports CSV import for two data types: account ledger entries and portfol
 Settings → Data → Export produces CSV files compatible with Pulse's import format. The export is a per-type round-trip — re-importing the exported files restores the same data.
 
 ### Is my financial data private?
-Yes. Your financial data stays on your device, with optional sync through your own iCloud account. Pulse never sends amounts, balances, names or notes. See the [Privacy Policy](./privacy.html) for details.
+Yes. Your financial data stays on your device, with optional sync through your own iCloud account. The one exception is yours to make: if you connect an AI assistant, Pulse sends a locked copy of your figures to its server so the assistant can answer. See the [Privacy Policy](./privacy.html) for details.
 
 ### What usage data does Pulse share, and how do I stop or erase it?
 Unless you switch it off: which features you use and which errors happen, once a day, under a random ID that isn't tied to you. The [Privacy Policy](./privacy.html) lists exactly what is sent.
@@ -48,6 +48,8 @@ I can't look up usage data from an email address, and I will never ask you to se
 After uninstalling, also delete the app's iCloud data: iOS Settings → [your name at the top] → iCloud → Manage Account Storage → Pulse → Delete.
 
 To erase your usage data, do it in the app before uninstalling (Settings → Privacy & security → Erase my usage data). Uninstalling does not erase it; without that step it is deleted on schedule, within 90 days.
+
+If you connected an AI assistant, turn it off before uninstalling: Settings → Connections → AI assistants → Turn off and delete the copy. Without that step the copy is erased within 30 days.
 
 ---
 
