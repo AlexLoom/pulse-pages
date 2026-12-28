@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Effective date: 27 December 2026**
+**Effective date: 28 December 2026**
 
 This Privacy Policy explains how Pulse ("Pulse", "the app") handles your data.
 
@@ -82,7 +82,7 @@ Because nothing links the ID to you, we cannot look up your usage data from an e
 
 ## 6. AI assistants (only if you turn them on)
 
-You can let Claude, an AI assistant made by **Anthropic**, answer questions about your Pulse figures. This is **off** until you allow it in Settings → Connections → AI assistants. If you never do, nothing in this section happens.
+You can let an AI assistant answer questions about your Pulse figures: **Claude**, made by Anthropic, or **ChatGPT**, made by OpenAI. This is **off** until you allow it in Settings → Connections → AI assistants, and you allow each one separately. If you never do, nothing in this section happens.
 
 ### What is sent
 
@@ -103,15 +103,21 @@ Pulse replaces the copy when you leave the app and after a bank sync, if somethi
 
 ### How it is kept
 
-- The copy is locked with a key on your device before it is sent. **We keep your copy locked, and we don't keep the key.** The key is stored on your device and inside Claude's sign-in to Pulse.
-- **To answer a question, our server opens the copy for a moment**, in memory, with the key that Claude sends along. It sends back the answer and keeps neither the key nor the opened copy.
+- The copy is locked with a key on your device before it is sent. **We keep your copy locked, and we don't keep the key.** The key is stored on your device and inside the sign-in to Pulse of each assistant you connect.
+- **To answer a question, our server opens the copy for a moment**, in memory, with the key that the assistant sends along. It sends back the answer and keeps neither the key nor the opened copy.
 - With the copy, the server keeps a random ID, a scrambled form of a secret that proves it is your device, the time and size of the last copy, and which assistants are connected and since when.
+- With the first copy, your device sends a proof from Apple that it runs the real Pulse. The server checks it and doesn't keep it.
 - The server runs on **Cloudflare**. The copy is stored and opened **in the EU**. Questions, answers and sign-in records may pass through or be cached by Cloudflare elsewhere.
 - As with usage measurement, the server does not read or store IP addresses and keeps no request logs.
 
 ### Who gets the answers
 
-The answers go to **Anthropic**, which runs Claude, under [its own privacy policy](https://www.anthropic.com/legal/privacy). Claude can only read. It cannot change anything in Pulse.
+The answers go to the company that runs the assistant you asked, under its own privacy policy:
+
+- Claude: **Anthropic** ([privacy policy](https://www.anthropic.com/legal/privacy))
+- ChatGPT: **OpenAI** ([privacy policy](https://openai.com/policies/privacy-policy/))
+
+Both can only read. They cannot change anything in Pulse.
 
 We don't sell these figures, use them for advertising, or use them for anything except answering your questions.
 
@@ -121,7 +127,7 @@ We don't sell these figures, use them for advertising, or use them for anything 
 - **Turn off and delete the copy:** the copy is deleted from the server at once, and every assistant is disconnected. For 30 days Cloudflare can still restore the deleted copy, in its locked form. We can't switch that off.
 - **If Pulse doesn't update the copy for 30 days**, for example because you deleted the app, it is erased on its own.
 - "Delete all data" in Pulse also turns this off.
-- **None of this deletes what Claude has already told you.** Delete those chats in Claude.
+- **None of this deletes what an assistant has already told you.** Delete those chats in Claude or ChatGPT.
 
 There is no account behind the copy, so we can't find yours from an email address. Use the buttons in the app.
 
